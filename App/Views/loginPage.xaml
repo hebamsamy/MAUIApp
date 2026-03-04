@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App.Views.loginPage"
+             Title="loginPage">
+    <VerticalStackLayout Margin="20,0,20,0"  Spacing="20">
+        <Label FontSize="40" 
+            Text="Welcome back! please log in"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Entry 
+            x:Name="emailInput" 
+            Text="{Binding Email}"
+             Placeholder="Enter Email"  Keyboard="Email" ></Entry>
+        <Entry x:Name="passInput" Placeholder="Enter Password" IsPassword="True" Text="{Binding Password}" Keyboard="Numeric" ></Entry>
+
+
+        <Button Text="Go to Menu Page" WidthRequest="150" Clicked="LoginClicked"></Button>
+
+        <HorizontalStackLayout HorizontalOptions="Center" Spacing="30">
+            <Label>Go</Label>
+            <Label>To</Label>
+            <Label>Page</Label>
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
